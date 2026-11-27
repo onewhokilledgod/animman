@@ -1,41 +1,41 @@
 {
-	"name": "@animman/tma",
-	"version": "1.0.0",
-	"description": "",
-	"homepage": "https://github.com/boyra4483/animan#readme",
-	"bugs": {
-		"url": "https://github.com/boyra4483/animan/issues"
-	},
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/boyra4483/animan.git"
-	},
-	"license": "ISC",
-	"author": "boyra",
-	"type": "module",
-	"main": "index.js",
-	"private": true,
-	"scripts": {
-		"dev": "node ./esbuild.config.ts dev",
-		"build": "node ./esbuild.config.ts"
-	},
-	"devDependencies": {
-		"@types/node": "^26.6.11",
-		"@types/react": "^19.3.0",
-		"@types/react-dom": "^19.3.0",
-		"esbuild": "0.28.2",
-		"typescript": "^7.0.2"
-	},
-	"dependencies": {
-		"@animman/config": "workspace:*",
-		"@animman/shared": "workspace:*",
-		"@jgoz/esbuild-plugin-html": "^2.0.0",
-		"@telegram-apps/telegram-ui": "^2.1.13",
-		"@twa-dev/sdk": "^8.0.2",
-		"axios": "^1.20.0",
-		"eruda": "^3.4.3",
-		"react": "^19.3.0",
-		"react-dom": "^19.3.0",
-		"react-router": "^8.4.0"
-	}
+  "name": "@animman/tma",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/onewhokilledgod/animan#readme",
+  "bugs": {
+    "url": "https://github.com/onewhokilledgod/animan/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onewhokilledgod/animan.git"
+  },
+  "license": "ISC",
+  "author": "onewhokilledgod",
+  "type": "module",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "dev": "node ./esbuild.config.ts dev",
+    "build": "node ./esbuild.config.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "0.28.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@animman/config": "workspace:*",
+    "@animman/shared": "workspace:*",
+    "@jgoz/esbuild-plugin-html": "^2.0.0",
+    "@telegram-apps/telegram-ui": "^2.1.13",
+    "@twa-dev/sdk": "^8.0.2",
+    "axios": "^1.20.0",
+    "eruda": "^3.4.3",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-router": "^8.4.0"
+  }
 }
