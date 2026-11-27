@@ -36,6 +36,9 @@ const buildOption: esbuild.BuildOptions = {
     htmlPlugin({
       template: path.join(rootDir, "index.html"),
       defer: true,
+      chunks: (outputPath, output) => {
+        return Boolean(output.entryPoint) || outputPath.endsWith(".css");
+      },
     }),
   ],
   loader: {
