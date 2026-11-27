@@ -57,6 +57,7 @@ async function build() {
   const ctx = await esbuild.context(buildOption);
   await ctx.serve({
     servedir: `${rootDir}/dist`,
+    fallback: `${rootDir}/dist/index.html`,
   });
   await ctx.watch();
 }
